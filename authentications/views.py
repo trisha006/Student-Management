@@ -8,12 +8,13 @@ from .models import OTP
 from .serializers import (
     CustomUserCreateSerializer,
     OTPSerializer,
-    LoginSerializer
+    LoginSerializer,
+    UserProfileSerializer,
 )
 from rest_framework_simplejwt.tokens import RefreshToken
 from django.core.mail import EmailMultiAlternatives
 from django.template.loader import render_to_string
-
+from .models import UserProfile
 
 import random
 
